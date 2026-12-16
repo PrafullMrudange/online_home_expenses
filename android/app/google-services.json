@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "893988519762",
+    "project_id": "home-expense-online",
+    "storage_bucket": "home-expense-online.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:893988519762:android:bc52a8d5c8d8aacf5a848b",
+        "android_client_info": {
+          "package_name": "com.example.online_home_expenses"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDye927m06qIx6gSVlcsN-BtJUw-S-KI_w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:893988519762:android:2d503467a3c24ed85a848b",
+        "android_client_info": {
+          "package_name": "com.example.todo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDye927m06qIx6gSVlcsN-BtJUw-S-KI_w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
